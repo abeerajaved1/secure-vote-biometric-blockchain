@@ -1,0 +1,80 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px;
+  background: white;
+  border-bottom: 1px solid #ccc;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #e7e9ec;
+}
+
+.logo-img {
+  width: 40px;
+  height: 40px;
+}
+
+.dashboard-header nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+}
+
+.dashboard-header nav a:hover {
+  text-decoration: underline;
+}
+
+.appointment-bar a {
+  color: #ffde59;
+  text-decoration: underline;
+}
+
+.title-section {
+  background: #0d3b78;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* Always 4 in one line */
+  gap: 20px;
+  padding: 30px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 50px;
+  text-align: center;         /* centers icon + text horizontally */
+  display: flex;
+  flex-direction: column;     /* stacks icon over text */
+  align-items: center;        /* ensures both are centered */
+  justify-content: center;
+  transition: 0.3s;
+}
+ .card:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  transform: translateY(-3px);
+} 
+.card svg {
+  margin-bottom: 10px;        
+}
+
+.card h4 {
+  margin: 0;
+  font-size: 16px;
+}

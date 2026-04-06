@@ -1,0 +1,57 @@
+.sidebar {
+  background-color: #2b2e38;
+  color: white;
+  width: 240px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+.logo {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.logo span {
+  color: #21a1f1;
+}
+
+.nav-list {
+  list-style: none;
+  padding: 0;
+}
+
+.nav-list li {
+  padding: 12px 0;
+  color: #ccc;
+  cursor: pointer;
+}
+
+.nav-list li.active,
+.nav-list li:hover {
+  color: white;
+  font-weight: bold;
+}
+
+.account p {
+  font-size: 13px;
+  margin: 10px 0;
+  color: #aaa;
+}
+
+@media screen and (max-width: 768px) {
+  .sidebar {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    width: 100%;
+  }
+
+  .nav-list {
+    display: flex;
+    gap: 15px;
+  }
+}

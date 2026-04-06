@@ -1,0 +1,25 @@
+.topbar {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+}
+
+.title {
+  font-size: 18px;
+  flex-grow: 1;
+}
+
+.status {
+  background-color: #21a1f1;
+  color: white;
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.date {
+  font-size: 13px;
+  color: #666;
+}
